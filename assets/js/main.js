@@ -1,0 +1,1 @@
+const m=document.getElementById('mobileMenuBtn');const menu=document.getElementById('mobileMenu');if(m&&menu){m.onclick=()=>menu.classList.toggle('hidden');}
